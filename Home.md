@@ -1,1 +1,10 @@
-Welcome to the Intent-Aware-RAG wiki!
+# Welcome to the Intent-Aware-RAG Technical Wiki
+
+This Wiki serves as the deep-dive documentation for the 5W1H-Structured RAG paradigm. While the README provides the high-level vision, these pages detail the engineering logic required to move beyond simple vector similarity.
+
+## 📖 Key Documentation
+* **[Technical Specification: 5W1H Extraction](Technical-Specification-5W1H-Extraction)**: Learn how we decompose unstructured text into Who, When, Where, What, Why, and How.
+* **Architecture Overview**: (Coming Soon) A breakdown of the Intent-Aware routing layer.
+
+## 🎯 Our Goal
+To eliminate RAG hallucinations by replacing "Fuzzy Semantic Matching" with "Deterministic Logical Accounting."
