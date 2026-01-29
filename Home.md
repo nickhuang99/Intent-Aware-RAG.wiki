@@ -5,7 +5,7 @@ This Wiki serves as the deep-dive documentation for the 5W1H-Structured RAG para
 ## 📖 Key Documentation
 * **[Technical Specification: 5W1H Extraction](https://github.com/nickhuang99/Intent-Aware-RAG/wiki/5W1H%E2%80%90Extraction%E2%80%90Logic)**: Learn how we decompose unstructured text into Who, When, Where, What, Why, and How.
 * **[Vector Fallacy Golden Set](Dataset-Vector-Fallacy-Golden-Set)**: Access the "Trap Queries" used to test RAG failure points.
-* **[Benchmarking Framework](Benchmarking-Framework)**: See the metrics we use to prove 5W1H superiority.
+* **[Benchmarking Framework](https://github.com/nickhuang99/Intent-Aware-RAG/wiki/Benchmarking%E2%80%90Framework)**: See the metrics we use to prove 5W1H superiority.
 * **Architecture Overview**: (Coming Soon) A breakdown of the Intent-Aware routing layer.
 
 ## 🎯 Our Goal
